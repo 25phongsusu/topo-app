@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOPO Kids - Tiếng Anh Vui Nhộn Cho Trẻ Em</title>
+  <title>Trâu Xanh Kids - Tiếng Anh Vui Nhộn Cho Trẻ Em</title>
+  <link rel="icon" type="image/png" href="images/icon-trau-xanh.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -27,8 +28,8 @@
     body {
       font-family: 'Nunito', sans-serif;
       font-size: 18px;
-      background-color: #FFFBEB;
-      background-image: radial-gradient(#FDE68A 2px, transparent 2px), radial-gradient(#BAE6FD 2px, #FFFBEB 2px);
+      background-color: #F0F9FF;
+      background-image: radial-gradient(#BAE6FD 2.5px, transparent 2.5px), radial-gradient(#BBF7D0 2.5px, #F0F9FF 2.5px);
       background-size: 40px 40px;
       background-position: 0 0, 20px 20px;
       color: #1E1B4B;
@@ -103,8 +104,8 @@
     #app-shell[data-mode="web"] {
       max-width: 72rem;
       border-radius: 2rem;
-      border: 4px solid #38BDF8;
-      box-shadow: 0 12px 0 #0284C7, 0 24px 40px rgba(14, 165, 233, 0.18);
+      border: 4px solid #2D9FE8;
+      box-shadow: 0 12px 0 #0D6EAB, 0 24px 40px rgba(14, 165, 233, 0.18);
     }
 
     #app-shell[data-mode="web"] #pets-grid {
@@ -163,8 +164,8 @@
       width: 100%;
       height: min(840px, 86vh);
       border-radius: 2.5rem;
-      border: 7px solid #38BDF8;
-      box-shadow: 0 12px 0 #0284C7, 0 20px 35px rgba(14, 165, 233, 0.22);
+      border: 7px solid #2D9FE8;
+      box-shadow: 0 12px 0 #0D6EAB, 0 20px 35px rgba(14, 165, 233, 0.22);
       display: flex;
       flex-direction: column;
       overflow: hidden;
@@ -364,12 +365,12 @@
       <!-- Hàng 1: Logo & Sao -->
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-3">
-          <div class="w-14 h-14 rounded-2xl bg-[#FF6B35] border-2 border-[#EA580C] shadow-[0_5px_0_#C2410C] text-white flex items-center justify-center font-display font-bold text-3xl">
-            T
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white border-2 border-[#2D9FE8] shadow-[0_5px_0_#0D6EAB] flex items-center justify-center p-1.5 overflow-hidden">
+            <img src="images/icon-trau-xanh.png" alt="Logo Trâu Xanh" class="w-full h-full object-contain" />
           </div>
           <div>
-            <h1 class="font-display font-bold text-[26px] sm:text-[32px] text-[#1E1B4B] leading-none">
-              TOPO <span class="text-[#FF6B35]">KIDS</span>
+            <h1 class="font-display font-bold text-[24px] sm:text-[30px] text-[#2D9FE8] leading-none tracking-tight">
+              TRÂU XANH <span class="text-[#0D6EAB]">KIDS</span>
             </h1>
             <p id="header-topic-subtitle" class="text-[17px] sm:text-[18px] font-extrabold text-[#0369A1] mt-0.5 leading-tight">
               Chủ đề: Động Vật Nuôi
@@ -495,7 +496,7 @@
 
             <div id="pr-right-col" class="w-full flex flex-col items-center mt-5 sm:mt-0">
               <div class="flex items-baseline justify-center gap-3">
-                <h2 id="pr-word" class="font-display font-bold text-4xl sm:text-5xl text-[#FF6B35]">cat</h2>
+                <h2 id="pr-word" class="font-display font-bold text-4xl sm:text-5xl text-[#1B8CD6]">cat</h2>
                 <span id="pr-ipa" class="ipa-tag text-[18px] font-bold text-[#0369A1] bg-[#E0F2FE] px-3 py-1 rounded-xl">/kæt/</span>
               </div>
               <div class="mt-2 font-display font-bold text-[22px] text-[#14532D] bg-[#DCFCE7] px-5 py-1 rounded-xl">
@@ -519,7 +520,7 @@
                   <span class="eq-bar w-2 bg-[#FACC15] rounded-full"></span>
                   <span class="eq-bar w-2 bg-[#22C55E] rounded-full"></span>
                   <span class="eq-bar w-2 bg-[#0EA5E9] rounded-full"></span>
-                  <span class="text-[18px] font-bold text-[#FF6B35] ml-2">Đang lắng nghe bé...</span>
+                  <span class="text-[18px] font-bold text-[#1B8CD6] ml-2">Đang lắng nghe bé...</span>
                 </div>
                 <div id="pr-result-box" class="mt-3 min-h-[44px] flex flex-col items-center justify-center text-center"></div>
                 <button id="btn-mic-fallback" onclick="simulatePronunciationSuccess()" class="mt-2 text-base font-bold text-[#0284C7] underline">Mô phỏng bé đọc đúng</button>
@@ -773,7 +774,7 @@
     </main>
 
     <footer class="py-4 px-6 bg-[#F0F9FF] border-t-4 border-[#BAE6FD] flex items-center justify-between text-[16px] font-bold text-[#0369A1]">
-      <span class="font-display">TOPO Kids English • 5 Chủ đề & 4 Trò chơi</span>
+      <span class="font-display">Trâu Xanh Kids English • 5 Chủ đề & 4 Trò chơi</span>
       <button onclick="playPopSound(); resetProgress()" class="btn-lego px-4 py-1.5 rounded-xl bg-white border-2 border-[#BAE6FD] shadow-[0_3px_0_#7DD3FC] text-[15px] text-[#0284C7] hover:text-[#DC2626] font-display font-bold">
         Đặt lại
       </button>
@@ -1402,7 +1403,7 @@
         btnM.className = 'btn-lego min-h-[44px] flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-display text-sm sm:text-base font-bold bg-[#F0F9FF] text-[#0369A1] border-2 border-[#BAE6FD] shadow-[0_4px_0_#7DD3FC]';
       } else {
         if (notch) notch.classList.remove('hidden');
-        btnM.className = 'btn-lego min-h-[44px] flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-display text-sm sm:text-base font-bold bg-[#FF6B35] text-white border-2 border-[#EA580C] shadow-[0_4px_0_#C2410C]';
+        btnM.className = 'btn-lego min-h-[44px] flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-display text-sm sm:text-base font-bold bg-[#2D9FE8] text-white border-2 border-[#1B8CD6] shadow-[0_4px_0_#0D6EAB]';
         btnW.className = 'btn-lego min-h-[44px] flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-display text-sm sm:text-base font-bold bg-[#F0F9FF] text-[#0369A1] border-2 border-[#BAE6FD] shadow-[0_4px_0_#7DD3FC]';
       }
       if (currentTab === 'match') setTimeout(drawAllMatchedLines, 80);
@@ -1535,7 +1536,7 @@
         const btn = document.getElementById(`tab-${v}`);
         if (btn) {
           if (v === tab) {
-            btn.className = 'btn-lego tab-btn min-h-[60px] py-2 px-1 rounded-2xl font-display font-bold text-xs sm:text-[17px] flex flex-col items-center justify-center gap-0.5 bg-[#FF6B35] text-white border-2 border-[#EA580C] shadow-[0_5px_0_#C2410C]';
+            btn.className = 'btn-lego tab-btn min-h-[60px] py-2 px-1 rounded-2xl font-display font-bold text-xs sm:text-[17px] flex flex-col items-center justify-center gap-0.5 bg-[#2D9FE8] text-white border-2 border-[#1B8CD6] shadow-[0_5px_0_#0D6EAB]';
           } else {
             btn.className = 'btn-lego tab-btn min-h-[60px] py-2 px-1 rounded-2xl font-display font-bold text-xs sm:text-[17px] flex flex-col items-center justify-center gap-0.5 bg-white text-[#0369A1] border-2 border-[#BAE6FD] shadow-[0_5px_0_#7DD3FC]';
           }
@@ -1587,7 +1588,7 @@
           </div>
           <div class="font-display text-[20px] font-bold text-[#14532D] bg-[#DCFCE7] px-4 py-1 rounded-2xl mt-1">${item.meaning}</div>
           <div id="svg-wrap-${item.id}" class="w-32 h-32 sm:w-36 sm:h-36 flex items-center justify-center my-2">${item.svg}</div>
-          <div class="font-display font-bold text-3xl sm:text-4xl text-[#FF6B35] leading-none mb-3">${item.word}</div>
+          <div class="font-display font-bold text-3xl sm:text-4xl text-[#1B8CD6] leading-none mb-3">${item.word}</div>
           <div class="w-full pt-3 border-t-2 border-[#F0F9FF]">
             <button onclick="event.stopPropagation(); bouncePetCard('${item.id}'); speakWord('${item.word}')"
               class="btn-lego w-full min-h-[60px] py-2 px-4 rounded-2xl bg-[#0EA5E9] border-2 border-[#0284C7] shadow-[0_5px_0_#0369A1] text-white font-display text-[18px] font-bold flex items-center justify-center gap-2">
@@ -1680,7 +1681,7 @@
         const btn = document.createElement('button');
         btn.onclick = () => { stopRecognitionIfRunning(); currentPronounceIdx = idx; renderPronounceView(); speakPronounceTarget(false); };
         btn.className = `btn-lego min-h-[56px] py-2 px-2 rounded-2xl text-base font-display font-bold border-2 flex flex-col items-center justify-center ${
-          isCurrent ? 'bg-[#FF6B35] border-[#EA580C] text-white shadow-[0_4px_0_#C2410C]'
+          isCurrent ? 'bg-[#2D9FE8] border-[#1B8CD6] text-white shadow-[0_4px_0_#0D6EAB]'
           : stars > 0 ? 'bg-[#DCFCE7] border-[#22C55E] text-[#14532D] shadow-[0_4px_0_#16A34A]'
           : 'bg-white border-[#BAE6FD] text-[#0369A1] shadow-[0_4px_0_#7DD3FC]'
         }`;
@@ -1819,7 +1820,7 @@
         if (quizMode === 'sound' || quizMode === 'listen') {
           btn.innerHTML = `<div class="w-24 h-24 pointer-events-none">${opt.svg}</div><span class="font-display text-[18px] font-bold text-[#14532D] bg-[#DCFCE7] px-3 py-0.5 rounded-xl mt-1">${opt.meaning}</span>`;
         } else {
-          btn.innerHTML = `<span class="font-display font-bold text-3xl text-[#FF6B35]">${opt.word}</span>`;
+          btn.innerHTML = `<span class="font-display font-bold text-3xl text-[#1B8CD6]">${opt.word}</span>`;
         }
         btn.onclick = () => handleQuizAnswer(opt, btn);
         container.appendChild(btn);
@@ -1878,7 +1879,7 @@
         const c = document.createElement('div');
         c.id = `match-right-${item.id}`;
         c.className = `btn-lego rounded-2xl border-2 px-4 py-2 flex items-center justify-center cursor-pointer min-h-[72px] ${m ? 'bg-[#DCFCE7] border-[#22C55E]' : s ? 'bg-[#E0F2FE] border-[#0EA5E9]' : 'bg-white border-[#BAE6FD] shadow-[0_4px_0_#7DD3FC]'}`;
-        c.innerHTML = `<div class="text-center"><div class="font-display font-bold text-2xl text-[#FF6B35]">${item.word}</div>${showMatchHint ? `<div class="text-sm font-bold text-[#14532D]">${item.meaning}</div>` : ''}</div>`;
+        c.innerHTML = `<div class="text-center"><div class="font-display font-bold text-2xl text-[#1B8CD6]">${item.word}</div>${showMatchHint ? `<div class="text-sm font-bold text-[#14532D]">${item.meaning}</div>` : ''}</div>`;
         c.onclick = () => handleMatchTap('right', item.id);
         rc.appendChild(c);
       });
@@ -2020,7 +2021,7 @@
             ? 'btn-lego min-h-[115px] bg-white border-4 border-[#FACC15] rounded-3xl p-2 flex flex-col items-center justify-center shadow-[0_6px_0_#EAB308]'
             : 'btn-lego min-h-[115px] bg-[#0EA5E9] hover:bg-[#0284C7] border-4 border-[#0284C7] rounded-3xl p-2 flex items-center justify-center shadow-[0_6px_0_#0369A1] text-white font-display text-4xl';
         btn.innerHTML = (c.flipped || c.matched)
-          ? `<div class="w-16 h-16 pointer-events-none">${c.item.svg}</div><span class="font-display text-base font-bold text-[#FF6B35] mt-1">${c.item.word}</span>`
+          ? `<div class="w-16 h-16 pointer-events-none">${c.item.svg}</div><span class="font-display text-base font-bold text-[#1B8CD6] mt-1">${c.item.word}</span>`
           : `<span>?</span>`;
         btn.onclick = () => flipMemoryCard(idx);
         grid.appendChild(btn);
@@ -2191,7 +2192,7 @@
         btn.disabled = l.used || spellSolved;
         btn.className = l.used
           ? 'w-14 h-16 rounded-2xl bg-[#F1F5F9] border-2 border-[#E2E8F0] text-[#94A3B8] font-display text-3xl font-bold'
-          : 'btn-lego w-14 h-16 rounded-2xl bg-[#FF6B35] border-2 border-[#EA580C] shadow-[0_5px_0_#C2410C] text-white font-display text-3xl font-bold';
+          : 'btn-lego w-14 h-16 rounded-2xl bg-[#2D9FE8] border-2 border-[#1B8CD6] shadow-[0_5px_0_#0D6EAB] text-white font-display text-3xl font-bold';
         btn.textContent = l.ch;
         btn.onclick = () => {
           playSoundEffect('click'); l.used = true; spellChosen.push(l); renderSpellingWorkspace();
